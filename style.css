@@ -1,0 +1,160 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(-45deg,#4facfe,#00f2fe,#43e97b,#38f9d7);
+    background-size:400% 400%;
+    animation:bg 10s ease infinite;
+}
+
+@keyframes bg{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    padding:20px;
+}
+
+.todo-box{
+    width:430px;
+    background:rgba(255, 255, 255, 0.273);
+    backdrop-filter:blur(15px);
+    border-radius:20px;
+    padding:30px;
+    color:#fff;
+    box-shadow:0 8px 30px rgba(0,0,0,.3);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:10px;
+}
+
+#date{
+    text-align:center;
+    margin-bottom:20px;
+    color:#f1f1f1;
+}
+
+.search-box input,
+.input-box input{
+    width:100%;
+    padding:12px;
+    border:none;
+    outline:none;
+    border-radius:10px;
+    margin-bottom:15px;
+    font-size:16px;
+}
+
+.input-box{
+    display:flex;
+    gap:10px;
+}
+
+#addBtn{
+    width:55px;
+    border:none;
+    border-radius:10px;
+    background:#59c586;
+    color:#fff;
+    font-size:22px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#addBtn:hover{
+    transform:scale(1.08);
+}
+
+.counter{
+    display:flex;
+    justify-content:space-between;
+    margin:20px 0;
+}
+
+.box{
+    width:31%;
+    background:rgba(255,255,255,.2);
+    border-radius:12px;
+    text-align:center;
+    padding:12px;
+}
+
+.box h2{
+    font-size:24px;
+}
+
+ul{
+    list-style:none;
+}
+
+li{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(255,255,255,.18);
+    padding:14px;
+    border-radius:10px;
+    margin-top:12px;
+    transition:.3s;
+}
+
+li:hover{
+    transform:translateY(-3px);
+}
+
+.task-text.completed{
+    text-decoration:line-through;
+    opacity:.6;
+}
+
+.actions i{
+    margin-left:12px;
+    cursor:pointer;
+    font-size:18px;
+    transition:.3s;
+}
+
+.actions .fa-check{
+    color:#00ff88;
+}
+
+.actions .fa-trash{
+    color:#ff4d4d;
+}
+
+.actions i:hover{
+    transform:scale(1.2);
+}
+
+@media(max-width:500px){
+
+.todo-box{
+    width:100%;
+    padding:20px;
+}
+
+.counter{
+    flex-direction:column;
+    gap:10px;
+}
+
+.box{
+    width:100%;
+}
+
+}
